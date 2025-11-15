@@ -7,10 +7,10 @@
 // from the command palette.
 [
   {
-    "context": "Editor && vim_mode == insert",
+    "context": "Editor && (vim_mode == insert || vim_mode == visual)",
     "bindings": {
-      "escape": "vim::HelixNormalAfter",
-      "j d": "vim::HelixNormalAfter"
+      "escape": "vim::SwitchToHelixNormalMode",
+      "j d": "vim::SwitchToHelixNormalMode"
     }
   }
 ]
